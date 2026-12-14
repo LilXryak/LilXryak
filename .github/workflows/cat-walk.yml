@@ -1,0 +1,28 @@
+name: Refresh Cat Walk
+on:
+  schedule:
+    - cron: '23 6 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/cat-walk.yml'
+permissions:
+  contents: write
+concurrency:
+  group: cat-walk
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'LilXryak/LilXryak' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Fetch the public profile repository
+        run: git clone --depth=1 --branch main --single-branch https://github.com/LilXryak/LilXryak.git profile
+      - name: Check renderer
+        run: python3 profile/.github/render_cat_walk.py --self-test
+      - name: Refresh public commit graph
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 profile/.github/render_cat_walk.py

@@ -1,7 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="235" viewBox="0 0 1000 235">
-<defs><linearGradient id="bg"><stop stop-color="#181227"/><stop offset="1" stop-color="#392761"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#E8DBFF" stroke-opacity=".09"/></pattern></defs>
-<rect x="1" y="1" width="998" height="233" rx="26" fill="url(#bg)" stroke="#654A92" stroke-width="2"/><rect x="2" y="2" width="996" height="231" rx="25" fill="url(#grid)"/>
-<path d="M50 72V52h20m880 112v20h-20" fill="none" stroke="#BDA4FF" stroke-width="2" opacity=".65"/>
-<g font-family="ui-monospace,Consolas,monospace"><text x="77" y="69" fill="#D6C5FF" font-size="18" letter-spacing="3">GITHUB / PROFILES / 01</text><text x="72" y="142" fill="#FFFFFF" font-size="67" font-weight="700">LilXryak</text><text x="78" y="184" fill="#E0D3FF" font-size="22">Web apps &amp; Roblox games</text></g>
-<g fill="#DCC8FF" transform="translate(822 108) rotate(-17)"><ellipse cx="-24" cy="-13" rx="10" ry="15" transform="rotate(-20 -24 -13)"/><ellipse cx="-8" cy="-26" rx="10" ry="15" transform="rotate(-7 -8 -26)"/><ellipse cx="12" cy="-25" rx="10" ry="15" transform="rotate(10 12 -25)"/><ellipse cx="28" cy="-10" rx="10" ry="15" transform="rotate(22 28 -10)"/><path d="M-25 16C-24 6 -16 3 -12 -3C-6 -13 10 -12 16 -2C21 5 31 10 29 21C27 33 16 34 8 30C2 27 -3 27 -9 30C-19 35 -27 27 -25 16Z"/></g>
-<g fill="none" stroke="#F0BEF1" stroke-width="2" stroke-linecap="round"><path d="M906 76v18m-9-9h18M760 156v14m-7-7h14"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="285" viewBox="0 0 1000 285" role="img" aria-labelledby="title">
+<title id="title">LilXryak — Talentless developer. Cat-approved.</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#161123"/><stop offset="1" stop-color="#302154"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="#9365db" stop-opacity=".42"/><stop offset="1" stop-color="#9365db" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="31" height="31" patternUnits="userSpaceOnUse"><path d="M31 0H0V31" fill="none" stroke="#E8DBFF" stroke-opacity=".08"/></pattern>
+</defs>
+<style>
+.cursor{animation:blink 1.15s step-end infinite}
+.star{animation:twinkle 4s ease-in-out infinite}
+.s2{animation-delay:-2.2s}
+.s3{animation-delay:-3s}
+.step{animation:footstep 5.2s ease-in-out infinite}
+.p2{animation-delay:.45s}
+.p3{animation-delay:.9s}
+.eyes{transform-origin:790px 145px;animation:catblink 6s ease infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes twinkle{0%,100%{opacity:.3}50%{opacity:1}}
+@keyframes footstep{0%,100%{opacity:.16}20%{opacity:.85}58%{opacity:.38}}
+@keyframes catblink{0%,45%,50%,100%{transform:scaleY(1)}47%{transform:scaleY(.13)}}
+@media (prefers-reduced-motion: reduce){.cursor,.star,.step,.eyes{animation:none}}
+</style>
+<rect x="1" y="1" width="998" height="283" rx="25" fill="url(#bg)" stroke="#654A92" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="281" rx="24" fill="url(#grid)"/>
+<ellipse cx="794" cy="143" rx="203" ry="139" fill="url(#halo)"/>
+<path d="M27 51h946" stroke="#6A5690" stroke-opacity=".55"/>
+<g fill="#D9B6FA"><circle cx="40" cy="27" r="4"/><circle cx="56" cy="27" r="4" opacity=".66"/><circle cx="72" cy="27" r="4" opacity=".35"/></g>
+<g font-family="ui-monospace,Consolas,monospace">
+<text x="501" y="33" text-anchor="middle" fill="#D8C6F5" font-size="16" letter-spacing="3">LILXRYAK / NIGHT SHIFT</text>
+<text x="66" y="107" fill="#D2ACFF" font-size="23">$ whoami</text>
+<text x="61" y="179" fill="#fff" font-size="66" letter-spacing="-2" font-weight="700">LilXryak</text>
+<rect class="cursor" x="391" y="129" width="14" height="52" rx="2" fill="#CF9FFF"/>
+<text x="67" y="226" fill="#E0D3FF" font-size="23">Talentless developer. Cat-approved.</text>
+</g>
+<g stroke="#F0BEF1" stroke-width="2" stroke-linecap="round" fill="none">
+<path class="star" d="M687 87v17m-8.5-8.5h17"/><path class="star s2" d="M895 76v23m-11.5-11.5h23"/><path class="star s3" d="M920 153v12m-6-6h12"/>
+</g>
+<circle cx="790" cy="147" r="77" fill="#2B1D48" stroke="#8A66BF" stroke-opacity=".7" stroke-width="2"/>
+<path d="M746 147c0-8 2-16 7-23l-5-23q-1-8 6-5l22 15q14-5 28 0l22-15q7-3 6 5l-5 23q7 10 7 23c0 25-18 38-44 38s-44-13-44-38Z" fill="#20172F" stroke="#E3CAFF" stroke-width="3" stroke-linejoin="round"/>
+<g class="eyes" fill="#FFCD92"><ellipse cx="773" cy="145" rx="5" ry="8"/><ellipse cx="807" cy="145" rx="5" ry="8"/></g>
+<path d="M787 155q3 3 6 0m-3 3q-2 6-7 4m7-4q2 6 7 4" fill="none" stroke="#EABAF2" stroke-width="2" stroke-linecap="round"/>
+<g stroke="#BA9BDD" stroke-width="2" opacity=".7" stroke-linecap="round"><path d="M754 156l-12-3m11 10l-11 2m84-9l12-3m-11 10l11 2"/></g>
+<g fill="#C5A3F6" opacity=".45">
+<g transform="translate(716 232) rotate(-23) scale(.5)"><g class="step"><ellipse cx="-15" cy="-7" rx="5" ry="7" transform="rotate(-25 -15 -7)"/><ellipse cx="-5" cy="-14" rx="5" ry="7"/><ellipse cx="6" cy="-14" rx="5" ry="7"/><ellipse cx="16" cy="-7" rx="5" ry="7" transform="rotate(25 16 -7)"/><path d="M-14 8c0-5 5-7 8-11 4-5 9-5 13 0 3 4 8 6 8 11 0 7-7 9-12 6a6 6 0 0 0-6 0c-5 3-11 0-11-6Z"/></g></g>
+<g transform="translate(755 252) rotate(-7) scale(.54)"><g class="step p2"><ellipse cx="-15" cy="-7" rx="5" ry="7" transform="rotate(-25 -15 -7)"/><ellipse cx="-5" cy="-14" rx="5" ry="7"/><ellipse cx="6" cy="-14" rx="5" ry="7"/><ellipse cx="16" cy="-7" rx="5" ry="7" transform="rotate(25 16 -7)"/><path d="M-14 8c0-5 5-7 8-11 4-5 9-5 13 0 3 4 8 6 8 11 0 7-7 9-12 6a6 6 0 0 0-6 0c-5 3-11 0-11-6Z"/></g></g>
+<g transform="translate(806 239) rotate(13) scale(.63)"><g class="step p3"><ellipse cx="-15" cy="-7" rx="5" ry="7" transform="rotate(-25 -15 -7)"/><ellipse cx="-5" cy="-14" rx="5" ry="7"/><ellipse cx="6" cy="-14" rx="5" ry="7"/><ellipse cx="16" cy="-7" rx="5" ry="7" transform="rotate(25 16 -7)"/><path d="M-14 8c0-5 5-7 8-11 4-5 9-5 13 0 3 4 8 6 8 11 0 7-7 9-12 6a6 6 0 0 0-6 0c-5 3-11 0-11-6Z"/></g></g>
+</g></svg>

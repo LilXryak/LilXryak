@@ -13,5 +13,5 @@
 ### Cat Walk
 
 <p align="center">
-  <img src="./assets/cat-walk-2026-12-14.svg" alt="Cat Walk: 11 public commits across 3 active days in the year through December 14, 2026" width="100%">
+  <img src="./assets/cat-walk.svg" alt="Cat Walk: animated chart of public GitHub commits" width="100%">
 </p>

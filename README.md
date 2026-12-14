@@ -1,16 +1,14 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/profile-banner.svg" alt="LilXryak · Web apps &amp; Roblox games" width="100%">
+</p>
 
-<!--
-**LilXryak/LilXryak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I’m Egor. I build for the browser and Roblox, from video calls that run in a tab to a game where you wake sleeping creatures with a flute.
 
-Here are some ideas to get you started:
+### Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is |
+| :--- | :--- |
+| [**Wake Up a Verity!**](https://www.roblox.com/games/118177012237917/Wake-Up-a-Verity) | A Roblox game about waking and collecting sleeping Verities. |
+| [**Nebula**](https://github.com/LilXryak/nebula) | Browser-based video calls with WebRTC and a one-script Ubuntu setup. |
+
+<sub>🐾 The cat is in charge of code review.</sub>

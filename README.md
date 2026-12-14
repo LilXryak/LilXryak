@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="LilXryak — Talentless developer. Cat-approved." width="100%">
+  <img src="./assets/profile-banner.svg?v=night-shift" alt="LilXryak — Talentless developer. Cat-approved." width="100%">
 </p>
 
 ### Featured project
